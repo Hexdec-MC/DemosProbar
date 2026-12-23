@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HEXDEC — Ingeniería de Software, IA &amp; Demos Oficiales</title>
+  <meta name="description" content="Portafolio oficial y hub de demos interactivos desarrollados por HEXDEC. Sistemas SaaS, aplicaciones web progresivas (PWA) y soluciones con Inteligencia Artificial." />
+
+  <!-- Tipografías editoriales y técnicas -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <a href="#inicio" class="wordmark" aria-label="HEXDEC Inicio">
+      <span class="mark-dot"></span>
+      <span>HEXDEC</span>
+    </a>
+
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="#demos">Demos &amp; Software</a>
+      <a href="#pwa-guide">Instalar Apps</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#stack">Tecnologías</a>
+      <a href="#trayectoria">Trayectoria</a>
+      <a href="#contacto" class="btn-nav">Contrátame</a>
+    </nav>
+
+    <button class="menu-btn" type="button" data-menu-toggle aria-expanded="false">Menú</button>
+  </header>
+
+  <!-- Menú móvil -->
+  <div class="mobile-drawer" data-mobile-drawer hidden>
+    <a href="#demos">Demos &amp; Software</a>
+    <a href="#pwa-guide">Instalar Apps (PWA)</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#stack">Tecnologías</a>
+    <a href="#trayectoria">Trayectoria</a>
+    <a href="#contacto">Contrátame</a>
+  </div>
+
+  <main>
+
+    <!-- ================= HERO ================= -->
+    <section id="inicio" class="hero">
+      <div class="hero__grid">
+        <div class="hero__avatar-wrap" data-reveal>
+          <div class="avatar-ring">
+            <img src="img/avatar-hex.png" alt="Avatar oficial de Hex — HEXDEC" />
+          </div>
+          <span class="verified-badge mono">
+            <span class="pulse-dot"></span> Autoría Verificada · GitHub Official
+          </span>
+        </div>
+
+        <div class="hero__content" data-reveal style="--d: 120ms">
+          <p class="eyebrow">Ingeniería de Software &amp; Inteligencia Artificial</p>
+          <h1>Hi, I'm Hex</h1>
+          <p class="hero__typing">
+            Desarrollo <span class="accent" data-typing>Sistemas SaaS &amp; Apps PWA</span>
+          </p>
+          <p class="lead">
+            Creo experiencias digitales únicas, rápidas y listas para producción. Explora mis demos oficiales en vivo, prueba sus funciones con un clic usando tu cuenta de Google o instálalos en tu celular.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#demos" class="btn-primary">Explorar Demos en Vivo ↓</a>
+            <a href="#contacto" class="btn-outline">Cotizar Proyecto</a>
+          </div>
+
+          <div class="hero__socials" aria-label="Enlaces oficiales">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="mono">GitHub ↗</a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="mono">YouTube ↗</a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="mono">LinkedIn ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DEMOS & SOFTWARE (HUB PRINCIPAL) ================= -->
+    <section id="demos" class="demos">
+      <div class="section-head" data-reveal>
+        <div>
+          <p class="eyebrow">Vitrina Oficial · Código &amp; Arquitectura Propia</p>
+          <h2>Software y Demos en Vivo</h2>
+        </div>
+        <p class="lead">
+          Cada demo incluye acceso inmediato con Google y video tutorial de funcionamiento.
+        </p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="Filtrar proyectos" data-reveal>
+        <button type="button" class="filter-btn is-active" data-filter="all">Todos</button>
+        <button type="button" class="filter-btn" data-filter="saas">Sistemas SaaS / POS</button>
+        <button type="button" class="filter-btn" data-filter="pwa">Apps PWA</button>
+        <button type="button" class="filter-btn" data-filter="web">Web &amp; 3D</button>
+      </div>
+
+      <div class="demos-grid" data-demos-grid>
+        <!-- JavaScript inyectará aquí cada tarjeta de proyecto -->
+      </div>
+    </section>
+
+    <!-- ================= GUÍA DE INSTALACIÓN PWA ================= -->
+    <section id="pwa-guide" class="pwa-section">
+      <div class="pwa-box brackets" data-reveal>
+        <div class="pwa-box__info">
+          <p class="eyebrow">Experiencia Nativa sin Tiendas</p>
+          <h2>Instala mis demos en tu celular (PWA)</h2>
+          <p class="lead">
+            Mis sistemas están construidos como Aplicaciones Web Progresivas. Puedes abrirlos en tu navegador o instalarlos directo en tu pantalla de inicio en 5 segundos.
+          </p>
+        </div>
+
+        <div class="pwa-steps">
+          <div class="pwa-tabs">
+            <button type="button" class="pwa-tab is-active" data-os="android">Android (Chrome)</button>
+            <button type="button" class="pwa-tab" data-os="ios">iPhone (Safari)</button>
+          </div>
+
+          <ol class="pwa-list" data-pwa-steps="android">
+            <li><span class="mono accent">01</span> Abre el enlace del demo en <strong>Google Chrome</strong>.</li>
+            <li><span class="mono accent">02</span> Toca el menú de los tres puntos <strong>(⋮)</strong> arriba a la derecha.</li>
+            <li><span class="mono accent">03</span> Selecciona <strong>"Instalar aplicación"</strong> o "Agregar a pantalla principal".</li>
+          </ol>
+
+          <ol class="pwa-list" data-pwa-steps="ios" hidden>
+            <li><span class="mono accent">01</span> Abre el enlace del demo desde <strong>Safari</strong>.</li>
+            <li><span class="mono accent">02</span> Toca el botón <strong>Compartir</strong> (cuadro con flecha hacia arriba) abajo.</li>
+            <li><span class="mono accent">03</span> Desliza y toca <strong>"Agregar a inicio"</strong>.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICIOS ================= -->
+    <section id="servicios" class="services">
+      <div class="section-head" data-reveal>
+        <div>
+          <p class="eyebrow">Capacidades</p>
+          <h2>Servicios</h2>
+        </div>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card" data-reveal>
+          <span class="mono accent">01 / WEB &amp; PWA</span>
+          <h3>Desarrollo Full-Stack</h3>
+          <p>Creación de sistemas web modernos, responsivos y optimizados para SEO, integrando bases de datos en tiempo real y autenticación segura.</p>
+        </article>
+
+        <article class="service-card" data-reveal style="--d: 100ms">
+          <span class="mono accent">02 / PRODUCTO</span>
+          <h3>Diseño UI/UX</h3>
+          <p>Interfaces limpias, rápidas y orientadas a conversión, diseñadas para que cualquier usuario opere el software sin curva de aprendizaje.</p>
+        </article>
+
+        <article class="service-card" data-reveal style="--d: 200ms">
+          <span class="mono accent">03 / ARQUITECTURA &amp; IA</span>
+          <h3>Backend e Integración IA</h3>
+          <p>APIs robustas, automatización de procesos de negocio, flujos con inteligencia artificial y despliegue en la nube.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= TECNOLOGÍAS ================= -->
+    <section id="stack" class="stack">
+      <div class="section-head" data-reveal>
+        <div>
+          <p class="eyebrow">Herramientas</p>
+          <h2>Tecnologías que manejo</h2>
+        </div>
+      </div>
+
+      <div class="stack-grid" data-reveal>
+        <div class="stack-item"><span class="mono">HTML5</span></div>
+        <div class="stack-item"><span class="mono">CSS3 / Tailwind</span></div>
+        <div class="stack-item"><span class="mono">JavaScript / TS</span></div>
+        <div class="stack-item"><span class="mono">React / Next.js</span></div>
+        <div class="stack-item"><span class="mono">Supabase</span></div>
+        <div class="stack-item"><span class="mono">PostgreSQL / MySQL</span></div>
+        <div class="stack-item"><span class="mono">Python / IA</span></div>
+        <div class="stack-item"><span class="mono">PHP</span></div>
+        <div class="stack-item"><span class="mono">Git / GitHub</span></div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCACIÓN Y EXPERIENCIA ================= -->
+    <section id="trayectoria" class="timeline-section">
+      <div class="timeline-grid">
+        <div data-reveal>
+          <p class="eyebrow">Formación</p>
+          <h2>Educación</h2>
+          <div class="timeline-list">
+            <article class="timeline-item">
+              <span class="mono accent">SENATI · Egreso 2026</span>
+              <h3>Ingeniería de Software con Inteligencia Artificial</h3>
+              <p>Desarrollo Full-Stack, arquitectura de datos y soluciones aplicadas con IA.</p>
+            </article>
+            <article class="timeline-item">
+              <span class="mono accent">Plataforma Online · 2024</span>
+              <h3>Desarrollo Web Full-Stack</h3>
+              <p>Especialización en HTML, CSS, JavaScript, React y Node.js.</p>
+            </article>
+          </div>
+        </div>
+
+        <div data-reveal style="--d: 120ms">
+          <p class="eyebrow">Recorrido</p>
+          <h2>Experiencia</h2>
+          <div class="timeline-list">
+            <article class="timeline-item">
+              <span class="mono accent">2025 — Presente</span>
+              <h3>Freelance Software &amp; Web Developer</h3>
+              <p>Desarrollo de sistemas SaaS, cartas digitales QR y plataformas web a medida para negocios.</p>
+            </article>
+            <article class="timeline-item">
+              <span class="mono accent">HIND EIRL · 2023 — 2024</span>
+              <h3>Desarrollador Frontend</h3>
+              <p>Interfaces responsivas con React y optimización de rendimiento web.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACTO ================= -->
+    <section id="contacto" class="contact-section">
+      <div class="contact-box" data-reveal>
+        <div>
+          <p class="eyebrow">¿Te gustó algún demo?</p>
+          <h2>Implementemos este software en tu negocio.</h2>
+          <p class="lead">
+            Escríbeme para personalizar cualquiera de mis sistemas con tu marca o desarrollar una solución desde cero.
+          </p>
+          <a href="https://wa.me/51900000000" target="_blank" rel="noopener noreferrer" class="btn-outline">
+            Hablar por WhatsApp ↗
+          </a>
+        </div>
+
+        <form class="contact-form" data-contact-form>
+          <label class="field">
+            <span class="mono">Nombre</span>
+            <input type="text" name="name" required placeholder="Tu nombre o empresa" />
+          </label>
+          <label class="field">
+            <span class="mono">Correo</span>
+            <input type="email" name="email" required placeholder="correo@empresa.com" />
+          </label>
+          <label class="field">
+            <span class="mono">Sistema de interés</span>
+            <select name="system" data-system-select>
+              <option value="">Selecciona un demo o proyecto</option>
+              <option value="saas">Sistema SaaS / POS</option>
+              <option value="pwa">App PWA a medida</option>
+              <option value="web">Web / 3D / Landing</option>
+              <option value="ia">Integración con IA</option>
+            </select>
+          </label>
+          <label class="field">
+            <span class="mono">Mensaje</span>
+            <textarea name="message" rows="4" required placeholder="Cuéntame qué necesitas..."></textarea>
+          </label>
+          <button type="submit" class="btn-primary">Enviar Mensaje</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <p class="mono">HEXDEC · 2026 — Todos los demos y códigos exhibidos son propiedad intelectual de HEXDEC.</p>
+    <a href="#inicio" class="mono">Volver arriba ↑</a>
+  </footer>
+
+  <!-- ================= MODAL TUTORIAL ================= -->
+  <div class="modal" data-video-modal hidden role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__panel">
+      <div class="modal__head">
+        <div>
+          <p class="eyebrow">Tutorial Oficial de Uso</p>
+          <h3 id="modal-project-title" data-modal-title>Nombre del Proyecto</h3>
+        </div>
+        <button type="button" class="modal__close" data-modal-close aria-label="Cerrar modal">Cerrar ✕</button>
+      </div>
+      <div class="modal__video" data-video-container></div>
+      <div class="modal__foot">
+        <a href="#demos" class="btn-primary" data-modal-demo-link target="_blank" rel="noopener noreferrer">
+          Probar Demo Ahora ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="proyectos.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
