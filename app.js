@@ -74,7 +74,7 @@
   // ---------- 4. RENDERIZADO DE DEMOS Y FILTROS ----------
   const grid = document.querySelector('[data-demos-grid]');
   const filterBtns = document.querySelectorAll('.filter-btn');
-  const projectSelect = document.querySelector('#contact-project-select');
+  const projectSelect = document.querySelector('[data-system-select], #contact-project-select');
 
   function renderDemos(filtro = 'all') {
     if (!grid || typeof PROYECTOS_HEXDEC === 'undefined') return;
@@ -144,33 +144,30 @@
 
   function cerrarModalVideo() {
     if (!modal) return;
-    modal.close();
-    if (videoContainer) videoContainer.innerHTML = ''; // Detiene el video y libera memoria
-  }
+    modal.hidden = true;
+    if (videoContainer) videoContainer.innerHTML = '';
+    }
 
   if (grid && modal) {
     grid.addEventListener('click', (e) => {
       const btn = e.target.closest('[data-open-video]');
       if (!btn) return;
 
-      const proyecto = PROYECTOS_HEXDEC.find((p) => p.id === btn.dataset.openVideo);
-      if (!proyecto) return;
+      function abrirModalVideo(proyecto) {
+        if (!modal || !videoContainer) return;
+        if (modalTitle) modalTitle.textContent = proyecto.titulo;
+        if (modalDemoLink) modalDemoLink.href = proyecto.urlDemo;
 
-      if (modalTitle) modalTitle.textContent = proyecto.titulo;
-      if (modalDemoLink) modalDemoLink.href = proyecto.urlDemo;
-
-      if (videoContainer) {
         videoContainer.innerHTML = `
-          <iframe
-            src="https://youtube-nocookie.com{proyecto.youtubeId}?autoplay=1&rel=0"
+            <iframe
+            src="https://www.youtube-nocookie.com/embed/${proyecto.youtubeId}?autoplay=1&rel=0"
             title="Tutorial de ${proyecto.titulo}"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
             allowfullscreen>
-          </iframe>
+            </iframe>
         `;
-      }
-      modal.showModal();
-    });
+        modal.hidden = false;
+    }});
 
     closeModalBtn?.addEventListener('click', cerrarModalVideo);
     modal.addEventListener('click', (e) => {
@@ -211,7 +208,7 @@
       const mensaje = data.get('mensaje');
 
       const texto = `Hola Hex, soy *${nombre}*. Me interesa: *${proyecto}*. %0A%0AConsulta: ${mensaje}`;
-      const urlWa = `https://wa.me{TU_NUMERO_WHATSAPP}?text=${encodeURIComponent(texto).replace(/%250A/g, '%0A')}`;
+      const urlWa = `https://wa.me/${935828447}?text=${encodeURIComponent(texto)}`;
 
       if (formStatus) formStatus.textContent = 'Redirigiendo a WhatsApp...';
       window.open(urlWa, '_blank', 'noopener');

@@ -5,11 +5,12 @@ const PROYECTOS_HEXDEC = [
     categorias: ['saas', 'pwa'],
     esPWA: true,
     loginGoogle: true,
+    estado: 'En vivo · Vercel',
     imagen: 'img/demos/restaurante-qr.png',
-    problema: 'Elimina las colas, errores en comandas y demoras al pedir en restaurantes mediante menús interactivos y combos en tiempo real.',
+    problema: 'Elimina las colas, errores en comandas y demoras al pedir en restaurantes mediante menús interactivos, combos y control de caja.',
     tecnologias: ['React', 'Vite', 'Tailwind CSS', 'Supabase', 'PWA'],
-    urlDemo: 'https://github.io',
-    youtubeId: 'dQw4w9WgXcQ' // Reemplaza con el ID real de tu tutorial en YouTube
+    urlDemo: 'https://demorestaurante-ashen.vercel.app/',
+    youtubeId: 'dQw4w9WgXcQ'
   },
   {
     id: 'web-3d-interactiva',
